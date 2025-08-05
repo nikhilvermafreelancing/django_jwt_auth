@@ -7,6 +7,7 @@ from django.contrib.auth.base_user import BaseUserManager
 from django_jwt_auth.core_lib import generate_object_id
 
 
+
 class CustomUserManager(BaseUserManager):
     """
     Custom user model manager where email is the unique identifiers
